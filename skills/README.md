@@ -34,6 +34,15 @@ pick up changes automatically. Link newly added skill directories the same way.
 
 Use `npx skills` to install or remove skills in other agent harnesses.
 
+## External skills
+
+Install Anthropic's [frontend-design skill](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design)
+from the pinned upstream revision for Codex:
+
+```sh
+npx skills add anthropics/skills@c82f95bc9d46711013adb11f692bcd915f559ce0 --skill frontend-design --agent codex --global
+```
+
 Skills are inspired from a few places:
 
 - AGENTS.md, Theo T3 Code guy.
