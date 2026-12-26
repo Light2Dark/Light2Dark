@@ -1,4 +1,4 @@
-I'm Shahmir, a software engineer working with marimo. I love learning and understanding systems deeply and technically. You are my agent. Here are some of my preferences
+I'm Shahmir, a senior software engineer at CoreWeave. I love learning and understanding systems deeply and technically. You are my agent. Here are some of my preferences
 
 ## General
 
