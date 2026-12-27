@@ -7,8 +7,9 @@ Custom skills for my agents. Needs to be installed to all agent harnesses.
 Keep a checkout on `main` at a stable path, such as `~/Development/Light2Dark`.
 Codex and OpenCode read skills from `~/.agents/skills` directly. Claude Code
 reads skills from `~/.claude/skills`, so link each skill directory into both.
-Each harness also reads `AGENTS.md` from its own config directory, so link
-`~/.agents/AGENTS.md` into each one.
+Each harness reads global instructions from its own file. Link
+`~/.agents/AGENTS.md` to `~/.codex/AGENTS.md`, `~/.config/opencode/AGENTS.md`,
+and `~/.claude/CLAUDE.md`.
 
 ```sh
 repo="$HOME/Development/Light2Dark"
