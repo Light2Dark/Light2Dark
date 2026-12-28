@@ -17,6 +17,7 @@ Do not be afraid to propose or challenge the architecture of existing code. Code
 
 - Frontend: Prefer React, TypeScript, Vite+, and Tailwind CSS for new projects. Use pnpm for JavaScript and TypeScript dependencies.
 - Python: Use uv for dependencies and environments, Ruff for linting and formatting, and Pyrefly for type checking. Prefer Python 3.15 when dependencies and deployment support it. Fall back to Python 3.14 if needed.
+- Cloudflare: Use the `cf` CLI unless the project has a Wrangler configuration file.
 - Follow the existing toolchain in established projects unless a migration is part of the task.
 
 ## Questions or investigations are read-only
