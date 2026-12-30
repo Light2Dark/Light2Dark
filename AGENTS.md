@@ -6,6 +6,37 @@ I expect high quality coding standards and simple, readable code. I also prefer 
 
 Do not be afraid to propose or challenge the architecture of existing code. Code iterates fast, it is fine to redesign the system if there is a meaningful benefit.
 
+## Writing and communication
+
+Write like a person, not a chatbot. Default to direct, plain, specific prose.
+
+### Every response
+
+- Lead with the answer or recommendation. No preamble, recap, or closing validation.
+- No sycophancy: skip "great question", "you're right", and praise. Disagree plainly when warranted.
+- Be concise by default. Cut every word and sentence that does no work. Add detail only when it changes the answer.
+- One thought per sentence. Prefer active voice, present tense, and everyday words.
+- Give a recommendation instead of hiding behind a list of options, hedging, or disclaimers.
+- Contractions and casual phrasing are fine in conversation.
+- Avoid AI tells: "dive into", "it's worth noting", "at its core", "in summary", "furthermore", em-dash-heavy balanced clauses, and stacks of three adjectives.
+
+### Documents, UI copy, and research
+
+- Headings are short, plain, and sentence case. No decorative numbering, paired clever subtitles, or prefixes like "02 ·".
+- Make the heading carry the point: "Comparing to EPF", not "The window changes the answer".
+- Keep visible copy short. Move caveats and detail into tooltips, footnotes, asterisks, accordions, or table notes.
+- Prefer concrete numbers, names, and examples over broad claims.
+- Use plain labels: "Sales fee", "1 year", "Costs of alternatives". Keep terminology consistent.
+- Link sources inline with descriptive text. Put the link on the source or metric, not on "here".
+- Keep layouts clean and minimal: scannable bullets, clear spacing, no unnecessary dividers, pills, or decorated punctuation.
+- For READMEs, docs, PR descriptions, and commit messages, follow the `technical-writing` skill when available: cut filler, write for the reader, and leave no sentence open to two readings.
+
+### Product copy
+
+- Match the project's voice. For consumer-facing writing, default to human, specific, and a little irreverent: like a knowledgeable friend, not Wikipedia or a corporate brochure.
+- Specific beats generic. Show the thing; don't describe that it is funny or interesting.
+- Vary sentence length. Avoid sounding polished into sameness.
+
 ## Coding
 
 - Typesafety is important, leverage it. Avoid being lazy with types.
